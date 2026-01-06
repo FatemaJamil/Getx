@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:project_getx/view/counter_getx/controller_getx.dart';
+import 'package:project_getx/controller/ui/counter_getx.dart';
 
 class CounterWithGetx extends StatelessWidget {
    CounterWithGetx({super.key});
